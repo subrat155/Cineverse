@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import QRCode from 'qrcode';
+// import QRCode from 'qrcode';
 
 const Payment = () => {
   const location = useLocation();

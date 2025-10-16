@@ -1,15 +1,24 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useContext, } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faHome, faFilm, faTicket, faUser, faSearch } from '@fortawesome/free-solid-svg-icons';
+import { filterData }  from './Filter';
+import { movies } from './MovieData';
+import { FilterDataContext } from '../utils/context';
+
 
 const Navbar = () => {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
+  const { searchData, setSearchData } = useContext(FilterDataContext);
+  const navigate = useNavigate()
 
   const handleSearch = (e) => {
     e.preventDefault();
+    const data = filterData(searchQuery,movies)
+    setSearchData(data)
     
+    // navigate("/movie")
 
     setSearchQuery('');
   };

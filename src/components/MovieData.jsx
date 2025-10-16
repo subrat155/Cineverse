@@ -1,0 +1,70 @@
+export const movies = [
+    {
+      id: 1,
+      image: "..public/mov1.png",
+      title: "Kantara: A Legend Chapter 1",
+      description:
+        "Originally a Kannada film, this folklore-based thriller has been dubbed in Hindi and has become a significant hit.",
+      rating: "8.5/10",
+      genre: "Thriller",
+      image: "/mov1.png",
+      duration: "2h 28m",
+    },
+    {
+      id: 2,
+      image: "/mov2.png",
+      title: "De De Pyaar De 2",
+      description:
+        "The sequel to the 2019 romantic comedy, starring Ajay Devgn, Rakul Preet Singh, and R. Madhavan.",
+      rating: "7.2/10",
+      genre: "Romance",
+      duration: "2h 15m",
+    },
+    {
+      id: 3,
+      image: "/mov3.png",
+      title: "120 Bahadur",
+      description: "An action-packed historical drama featuring Farhan Akhtar.",
+      rating: "7.8/10",
+      genre: "Action",
+      duration: "2h 35m",
+    },
+    {
+      id: 4,
+      image: "/mov4.png",
+      title: "Jolly LLB 3",
+      description:
+        "The third installment in the popular courtroom comedy series.",
+      rating: "7.9/10",
+      genre: "Comedy",
+      duration: "2h 20m",
+    },
+    {
+      id: 5,
+      image: "/mov5.png",
+      title: "Mahayoddha Rama 3D",
+      description: "A 3D action film based on the Ramayana.",
+      rating: "8.1/10",
+      genre: "Action",
+      duration: "2h 10m",
+    },
+    {
+      id: 6,
+      image: "/mov6.png",
+      title: "Thamma",
+      description:
+        "A family drama starring Ayushmann Khurrana and Rashmika Mandanna.",
+      rating: "7.5/10",
+      genre: "Drama",
+      duration: "2h 5m",
+    },
+    {
+      id: 7,
+      image: "/mov7.png",
+      title: "Badass Ravi Kumar",
+      description: "A musical spoof action film from The Xposé universe.",
+      rating: "6.9/10",
+      genre: "Action",
+      duration: "2h 15m",
+    },
+  ];
